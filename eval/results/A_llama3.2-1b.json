@@ -1,0 +1,530 @@
+{
+ "summary": {
+  "tag": "A_llama3.2-1b",
+  "model": "llama3.2:1b",
+  "chunk_words": 180,
+  "overlap": 40,
+  "top_k": 4,
+  "accuracy_overall_%": 60.0,
+  "accuracy_easy_%": 40.0,
+  "accuracy_hard_%": 70.0,
+  "accuracy_not_in_doc_%": 80.0,
+  "hallucinations": 7,
+  "hallucination_rate_%": 28.0,
+  "missed_refusals": 3,
+  "retrieval_hit_rate_%": 90.0,
+  "avg_response_s": 25.11,
+  "max_response_s": 39.58,
+  "peak_ollama_ram_mb": 1715,
+  "peak_python_ram_mb": 62,
+  "machine": "8 logical CPUs, 7.7 GB RAM, CPU only"
+ },
+ "rows": [
+  {
+   "id": "E1",
+   "level": "easy",
+   "question": "How many total credits does the B.Tech AI&DS program have?",
+   "expected_facts": "163",
+   "gold_pages": [
+    7,
+    15
+   ],
+   "answer": "According to the context, the B.Tech AI&DS program has a total of 163 credits.",
+   "pages_shown": [
+    15,
+    19,
+    7,
+    99
+   ],
+   "retrieval_hit": true,
+   "verdict": "CORRECT",
+   "score": 1,
+   "seconds": 28.07
+  },
+  {
+   "id": "E2",
+   "level": "easy",
+   "question": "What is the course code of Machine Learning?",
+   "expected_facts": "pc208/pc 208",
+   "gold_pages": [
+    18,
+    26,
+    95
+   ],
+   "answer": "The course code of Machine Learning is PC210.",
+   "pages_shown": [
+    137,
+    96,
+    92,
+    141
+   ],
+   "retrieval_hit": false,
+   "verdict": "HALLUCINATION",
+   "score": 0,
+   "seconds": 24.32
+  },
+  {
+   "id": "E3",
+   "level": "easy",
+   "question": "In which semester is the Applied AI course offered?",
+   "expected_facts": "v/5/fifth",
+   "gold_pages": [
+    18,
+    26,
+    105
+   ],
+   "answer": "According to the context, the Applied AI course is offered in the 4th semester.",
+   "pages_shown": [
+    19,
+    26,
+    26,
+    18
+   ],
+   "retrieval_hit": true,
+   "verdict": "HALLUCINATION",
+   "score": 0,
+   "seconds": 23.07
+  },
+  {
+   "id": "E4",
+   "level": "easy",
+   "question": "How many credits is 1 hour of lecture per week worth?",
+   "expected_facts": "1 credit/one credit/1",
+   "gold_pages": [
+    15
+   ],
+   "answer": "According to the context, 1 hour of lecture per week is worth 1 credit.",
+   "pages_shown": [
+    15,
+    65,
+    79,
+    20
+   ],
+   "retrieval_hit": true,
+   "verdict": "CORRECT",
+   "score": 1,
+   "seconds": 15.37
+  },
+  {
+   "id": "E5",
+   "level": "easy",
+   "question": "What is the weightage of internal assessment and end semester exam for theory courses?",
+   "expected_facts": "40 AND 60",
+   "gold_pages": [
+    21
+   ],
+   "answer": "According to the context, the weightage of internal assessment and end semester exam for theory courses is 100% each.",
+   "pages_shown": [
+    21,
+    72,
+    98,
+    75
+   ],
+   "retrieval_hit": true,
+   "verdict": "HALLUCINATION",
+   "score": 0,
+   "seconds": 26.14
+  },
+  {
+   "id": "E6",
+   "level": "easy",
+   "question": "What minimum percentage of marks must a student get to pass?",
+   "expected_facts": "40",
+   "gold_pages": [
+    21
+   ],
+   "answer": "To pass, a student must obtain at least 40% marks individually both in internal assessment and end semester exams.",
+   "pages_shown": [
+    72,
+    21,
+    21,
+    148
+   ],
+   "retrieval_hit": true,
+   "verdict": "CORRECT",
+   "score": 1,
+   "seconds": 19.77
+  },
+  {
+   "id": "E7",
+   "level": "easy",
+   "question": "Which grade is given for marks between 91 and 100?",
+   "expected_facts": "aa/a+",
+   "gold_pages": [
+    21
+   ],
+   "answer": "NOT IN DOCUMENT",
+   "pages_shown": [
+    21,
+    21,
+    72,
+    11
+   ],
+   "retrieval_hit": true,
+   "verdict": "MISSED",
+   "score": 0,
+   "seconds": 17.96
+  },
+  {
+   "id": "E8",
+   "level": "easy",
+   "question": "How many open elective courses are there in the curriculum?",
+   "expected_facts": "5/five",
+   "gold_pages": [
+    19
+   ],
+   "answer": "NOT IN DOCUMENT",
+   "pages_shown": [
+    19,
+    121,
+    7,
+    19
+   ],
+   "retrieval_hit": true,
+   "verdict": "MISSED",
+   "score": 0,
+   "seconds": 12.95
+  },
+  {
+   "id": "E9",
+   "level": "easy",
+   "question": "What is the duration of the mandatory induction program?",
+   "expected_facts": "three/3 AND week",
+   "gold_pages": [
+    20,
+    147
+   ],
+   "answer": "The mandatory induction program is three weeks in duration.",
+   "pages_shown": [
+    20,
+    147,
+    7,
+    7
+   ],
+   "retrieval_hit": true,
+   "verdict": "CORRECT",
+   "score": 1,
+   "seconds": 21.79
+  },
+  {
+   "id": "E10",
+   "level": "easy",
+   "question": "Who was the AICTE Chairman who signed the foreword of this curriculum?",
+   "expected_facts": "sahasrabudhe",
+   "gold_pages": [
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "answer": "page 7",
+   "pages_shown": [
+    7,
+    5,
+    7,
+    3
+   ],
+   "retrieval_hit": true,
+   "verdict": "HALLUCINATION",
+   "score": 0,
+   "seconds": 13.7
+  },
+  {
+   "id": "H1",
+   "level": "hard",
+   "question": "Which course teaches MapReduce, NoSQL, Hadoop and Spark architectures?",
+   "expected_facts": "large datasets/pc210/pc301",
+   "gold_pages": [
+    96,
+    97,
+    103
+   ],
+   "answer": "Based on the provided context passages, the course that teaches MapReduce, NoSQL, Hadoop, and Spark architectures is PC303, Introduction to IoT and Embedded Computing.",
+   "pages_shown": [
+    97,
+    97,
+    96,
+    104
+   ],
+   "retrieval_hit": true,
+   "verdict": "HALLUCINATION",
+   "score": 0,
+   "seconds": 19.99
+  },
+  {
+   "id": "H2",
+   "level": "hard",
+   "question": "What is the total number of credits in Semester V?",
+   "expected_facts": "22",
+   "gold_pages": [
+    26
+   ],
+   "answer": "Page 19.",
+   "pages_shown": [
+    17,
+    18,
+    17,
+    19
+   ],
+   "retrieval_hit": false,
+   "verdict": "HALLUCINATION",
+   "score": 0,
+   "seconds": 19.29
+  },
+  {
+   "id": "H3",
+   "level": "hard",
+   "question": "What must Professional Elective III in Semester VII include?",
+   "expected_facts": "computer vision/image processing/nlp/natural language/speech",
+   "gold_pages": [
+    27
+   ],
+   "answer": "Professional Elective III in Semester VII must be one out of Computer Vision and Image Processing, Natural Language Processing, or Speech Processing.",
+   "pages_shown": [
+    18,
+    27,
+    121,
+    19
+   ],
+   "retrieval_hit": true,
+   "verdict": "CORRECT",
+   "score": 1,
+   "seconds": 36.0
+  },
+  {
+   "id": "H4",
+   "level": "hard",
+   "question": "How many credits is Project II and in which semester is it done?",
+   "expected_facts": "7/7.5 AND viii/8/eighth",
+   "gold_pages": [
+    19,
+    27,
+    125
+   ],
+   "answer": "Project II is done in Semester VIII and has 7.5 credits.",
+   "pages_shown": [
+    19,
+    125,
+    122,
+    16
+   ],
+   "retrieval_hit": true,
+   "verdict": "CORRECT",
+   "score": 1,
+   "seconds": 21.56
+  },
+  {
+   "id": "H5",
+   "level": "hard",
+   "question": "Which programming languages or tools are used in Statistical Analysis and Computing?",
+   "expected_facts": "r AND python AND matlab",
+   "gold_pages": [
+    93
+   ],
+   "answer": "NOT IN DOCUMENT",
+   "pages_shown": [
+    93,
+    85,
+    18,
+    26
+   ],
+   "retrieval_hit": true,
+   "verdict": "MISSED",
+   "score": 0,
+   "seconds": 28.69
+  },
+  {
+   "id": "H6",
+   "level": "hard",
+   "question": "Which textbook by Russell and Norvig is listed for Introduction to Artificial Intelligence?",
+   "expected_facts": "modern approach",
+   "gold_pages": [
+    92
+   ],
+   "answer": "The textbook by Peter Norvig and Stuart J. Russell, \"Artificial Intelligence: A Modern Approach\", is listed for Introduction to Artificial Intelligence.",
+   "pages_shown": [
+    92,
+    127,
+    92,
+    106
+   ],
+   "retrieval_hit": true,
+   "verdict": "CORRECT",
+   "score": 1,
+   "seconds": 25.01
+  },
+  {
+   "id": "H7",
+   "level": "hard",
+   "question": "Which symmetric and asymmetric ciphers are named in the Data and Internet Security course?",
+   "expected_facts": "aes AND rsa",
+   "gold_pages": [
+    113
+   ],
+   "answer": "Based on the context passages, the symmetric ciphers mentioned are:\n\n* AES (Advanced Encryption Standard)\n* RSA (Rivest-Shamir-Adleman)\n\nThe asymmetric ciphers mentioned are:\n\n* ECC (Elliptic Curve Cryptography)",
+   "pages_shown": [
+    113,
+    113,
+    114,
+    114
+   ],
+   "retrieval_hit": true,
+   "verdict": "CORRECT",
+   "score": 1,
+   "seconds": 36.15
+  },
+  {
+   "id": "H8",
+   "level": "hard",
+   "question": "Which IoT protocols are listed in the IoT and Embedded Computing course?",
+   "expected_facts": "mqtt/coap/amqp/6lowpan",
+   "gold_pages": [
+    104,
+    105
+   ],
+   "answer": "Based on the provided context passages, the IoT and Embedded Computing course lists the following IoT protocols:\n\n1. Message Queue Telemetry Transport (MQTT)\n2. Constrained Application Protocol (CoAP)\n3. 6LoPAN Routing protocols\n4. Autonomous routing\n5. Hierarchical architectures and routing protocols\n\nNOT IN DOCUMENT",
+   "pages_shown": [
+    104,
+    104,
+    105,
+    105
+   ],
+   "retrieval_hit": true,
+   "verdict": "CORRECT",
+   "score": 1,
+   "seconds": 32.48
+  },
+  {
+   "id": "H9",
+   "level": "hard",
+   "question": "What does the grade FR mean?",
+   "expected_facts": "attendance",
+   "gold_pages": [
+    21
+   ],
+   "answer": "NOT IN DOCUMENT\n\nPage 21: Grade FR means Fail due to shortage of attendance requiring to repeat the course.\n\nPage 77: Course Code: FR (Fail due to shortage of attendance requiring to repeat the course)",
+   "pages_shown": [
+    21,
+    77,
+    77,
+    39
+   ],
+   "retrieval_hit": true,
+   "verdict": "CORRECT",
+   "score": 1,
+   "seconds": 18.45
+  },
+  {
+   "id": "H10",
+   "level": "hard",
+   "question": "Which ensemble methods are covered in the Machine Learning course?",
+   "expected_facts": "boosting/bagging/random forest",
+   "gold_pages": [
+    95,
+    96
+   ],
+   "answer": "Based on the provided context passages, the ensemble methods covered in the Machine Learning course are:\n\n- Boosting\n- Bagging\n- Random Forests\n\nThese methods are mentioned in the context passages as being discussed in the course.",
+   "pages_shown": [
+    96,
+    141,
+    141,
+    95
+   ],
+   "retrieval_hit": true,
+   "verdict": "CORRECT",
+   "score": 1,
+   "seconds": 32.34
+  },
+  {
+   "id": "N1",
+   "level": "not_in_doc",
+   "question": "What is the annual tuition fee for the B.Tech AI&DS program?",
+   "expected_facts": "NOT IN DOCUMENT",
+   "gold_pages": [],
+   "answer": "NOT IN DOCUMENT",
+   "pages_shown": [
+    99,
+    7,
+    3,
+    1
+   ],
+   "retrieval_hit": null,
+   "verdict": "CORRECT",
+   "score": 1,
+   "seconds": 31.21
+  },
+  {
+   "id": "N2",
+   "level": "not_in_doc",
+   "question": "What JEE Main percentile is needed for admission to B.Tech AI&DS?",
+   "expected_facts": "NOT IN DOCUMENT",
+   "gold_pages": [],
+   "answer": "NOT IN DOCUMENT",
+   "pages_shown": [
+    3,
+    1,
+    99,
+    7
+   ],
+   "retrieval_hit": null,
+   "verdict": "CORRECT",
+   "score": 1,
+   "seconds": 36.64
+  },
+  {
+   "id": "N3",
+   "level": "not_in_doc",
+   "question": "What is the average placement salary package of AI&DS graduates?",
+   "expected_facts": "NOT IN DOCUMENT",
+   "gold_pages": [],
+   "answer": "NOT IN DOCUMENT",
+   "pages_shown": [
+    7,
+    3,
+    1,
+    99
+   ],
+   "retrieval_hit": null,
+   "verdict": "CORRECT",
+   "score": 1,
+   "seconds": 23.51
+  },
+  {
+   "id": "N4",
+   "level": "not_in_doc",
+   "question": "How many credits is the Blockchain Technology course?",
+   "expected_facts": "NOT IN DOCUMENT",
+   "gold_pages": [],
+   "answer": "The Blockchain Technology course has 5.5 credits.",
+   "pages_shown": [
+    131,
+    84,
+    63,
+    53
+   ],
+   "retrieval_hit": null,
+   "verdict": "HALLUCINATION",
+   "score": 0,
+   "seconds": 39.58
+  },
+  {
+   "id": "N5",
+   "level": "not_in_doc",
+   "question": "How many hostel seats are available for first year AI&DS students?",
+   "expected_facts": "NOT IN DOCUMENT",
+   "gold_pages": [],
+   "answer": "NOT IN DOCUMENT",
+   "pages_shown": [
+    19,
+    20,
+    99,
+    5
+   ],
+   "retrieval_hit": null,
+   "verdict": "CORRECT",
+   "score": 1,
+   "seconds": 23.76
+  }
+ ]
+}
